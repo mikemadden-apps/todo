@@ -26,7 +26,7 @@ with a private store and a shared store, so there's no server to run.
 ## Setup
 
 Uses the same signing secrets as the Trio Browser Build, set on the
-`mikemadden-looping` organization: `TEAMID`, `GH_PAT`, `FASTLANE_KEY_ID`,
+`mikemadden-apps` organization: `TEAMID`, `GH_PAT`, `FASTLANE_KEY_ID`,
 `FASTLANE_ISSUER_ID`, `FASTLANE_KEY`, `MATCH_PASSWORD`, plus the existing
 `Match-Secrets` repository. Below, `TEAMID` means your 10-character Apple
 team ID.
